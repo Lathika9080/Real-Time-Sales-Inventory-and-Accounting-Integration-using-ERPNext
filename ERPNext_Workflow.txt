@@ -1,0 +1,60 @@
+ERPNext Project Workflow
+
+1. ERPNext System Setup
+Login → ERPNext Dashboard → Enable Modules
+The ERPNext system is installed and configured by enabling required modules such as Inventory, Selling, and Accounting. This provides the foundation for managing business operations within a single platform.
+
+2. Item Creation
+Stock → Item → Create
+Fields Used:
+- Item Name
+- Item Code
+- Item Group
+- Unit of Measure
+- Standard Selling Price
+This step is used to create and define products that will be used in inventory and sales transactions.
+
+3. Stock Entry (Inventory Setup)
+Stock → Stock Entry → New
+Types:
+- Material Receipt (Adding stock)
+Fields Used:
+- Item
+- Quantity
+- Warehouse
+This process updates inventory levels and ensures that stock is available for sales in real time.
+
+4. Customer Creation
+Selling → Customer → Create
+Fields Used:
+- Customer Name
+- Customer Type
+- Contact Details
+- Address
+This step creates a centralized database for storing customer information.
+
+5. Sales Order Creation
+Selling → Sales Order → New
+Fields Used:
+- Customer Name
+- Item Details
+- Quantity
+- Delivery Date
+Sales orders are created to record customer requests and check stock availability before processing.
+
+6. Sales Invoice Generation
+Selling → Sales Invoice → New
+Fields Used:
+- Customer
+- Items
+- Quantity
+- Price
+Once the order is confirmed, a sales invoice is generated. This automatically updates the accounting module and records the transaction.
+
+7. Accounting Integration
+Accounting → General Ledger / Reports
+Outputs Generated:
+- Revenue Records
+- Payment Entries
+- Financial Reports
+All sales transactions are automatically reflected in the accounting module, ensuring accurate financial tracking.
